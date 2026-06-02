@@ -1,5 +1,3 @@
-# Singgah
-
 # Info Kost Unair
 
 Aplikasi pencarian kost berdasarkan lokasi kampus Universitas Airlangga.
